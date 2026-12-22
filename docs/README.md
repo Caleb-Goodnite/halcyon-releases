@@ -14,8 +14,7 @@ The download buttons always go to the latest release. In `index.html`, update:
 1. The version and size under the first download button.
 2. The checksum section: the file name in each command and the SHA-256.
 3. The version and release date in the footer.
-4. The "Before you install version 1.5" note and the link to it under the first download button.
-   Remove both once a release has the installer fix.
+4. The "Before you install" note: its version, what has been tested, and which versions can't update.
 
 ## Where the artwork comes from
 
