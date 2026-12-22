@@ -3,9 +3,9 @@
 A static page: `index.html` and `style.css`, no build step and no scripts. Preview it with
 `python -m http.server -d docs` from the top of this repo.
 
-It is meant to be served by GitHub Pages for **this** repo (Settings > Pages > Deploy from a branch >
-`main`, `/docs`), at `https://caleb-goodnite.github.io/halcyon-releases/`. That is separate from
-`https://caleb-goodnite.github.io/halcyon/`, which serves Software Update to installed computers.
+It is served by Vercel (project `halcyon-os`, root directory `docs`, production branch `main`), at
+`https://halcyon-os.vercel.app/`. That is separate from `https://caleb-goodnite.github.io/halcyon/`,
+which serves Software Update to installed computers.
 
 ## After a new release
 
